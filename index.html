@@ -1,826 +1,845 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ajit Acharya | Authentic Vedic Puja & Ritual Services</title>
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <!-- FontAwesome for Spiritual & UI Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-    <style>
-        :root {
-            --primary-maroon: #800020;
-            --primary-dark-maroon: #5b0017;
-            --saffron-orange: #FF8C00;
-            --golden-yellow: #f4a200;
-            --warm-bg: #fffdf9;
-            --card-bg: #ffffff;
-            --text-dark: #2d2621;
-            --text-muted: #665b53;
-            --gold-border: #e2c079;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Poppins', sans-serif;
-            background-color: var(--warm-bg);
-            color: var(--text-dark);
-            line-height: 1.6;
-            overflow-x: hidden;
-        }
-
-        h1, h2, h3, .brand-title {
-            font-family: 'Cinzel', serif;
-        }
-
-        /* Top Header Bar */
-        .top-bar {
-            background-color: var(--primary-dark-maroon);
-            color: #fff;
-            padding: 8px 5%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            font-size: 0.88rem;
-        }
-
-        .top-bar a {
-            color: #ffd27d;
-            text-decoration: none;
-            margin-left: 15px;
-            font-weight: 500;
-        }
-
-        /* Main Navigation */
-        header {
-            background: #fff;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.06);
-            position: sticky;
-            top: 0;
-            z-index: 100;
-        }
-
-        nav {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 12px 20px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .logo-area {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            text-decoration: none;
-        }
-
-        .om-symbol {
-            font-size: 2.2rem;
-            color: var(--primary-maroon);
-            line-height: 1;
-        }
-
-        .brand-text h1 {
-            font-size: 1.35rem;
-            color: var(--primary-maroon);
-            font-weight: 700;
-            letter-spacing: 0.5px;
-        }
-
-        .brand-text p {
-            font-size: 0.75rem;
-            color: var(--saffron-orange);
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-        }
-
-        .nav-links {
-            display: flex;
-            list-style: none;
-            gap: 25px;
-            align-items: center;
-        }
-
-        .nav-links a {
-            text-decoration: none;
-            color: var(--text-dark);
-            font-weight: 500;
-            font-size: 0.95rem;
-            transition: color 0.3s;
-        }
-
-        .nav-links a:hover {
-            color: var(--primary-maroon);
-        }
-
-        .btn-call {
-            background: linear-gradient(135deg, var(--primary-maroon), var(--primary-dark-maroon));
-            color: #fff !important;
-            padding: 9px 20px;
-            border-radius: 25px;
-            box-shadow: 0 4px 8px rgba(128, 0, 32, 0.25);
-            transition: 0.3s;
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .btn-call:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 6px 12px rgba(128, 0, 32, 0.35);
-        }
-
-        /* Hero Banner */
-        .hero {
-            background: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), 
-                        radial-gradient(circle, #f98b10 0%, #b73204 60%, #520010 100%);
-            color: #fff;
-            padding: 80px 20px;
-            text-align: center;
-            position: relative;
-        }
-
-        .hero::before {
-            content: "";
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            height: 10px;
-            background: repeating-linear-gradient(90deg, #fdb813, #fdb813 15px, #d9531e 15px, #d9531e 30px);
-        }
-
-        .hero-content {
-            max-width: 850px;
-            margin: 0 auto;
-        }
-
-        .hero-om {
-            font-size: 3.5rem;
-            color: #ffd875;
-            margin-bottom: 10px;
-        }
-
-        .hero h2 {
-            font-size: 2.5rem;
-            font-weight: 700;
-            margin-bottom: 15px;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            text-shadow: 2px 2px 4px rgba(0,0,0,0.4);
-        }
-
-        .hero p {
-            font-size: 1.15rem;
-            margin-bottom: 30px;
-            color: #fff2d6;
-        }
-
-        .hero-buttons {
-            display: flex;
-            justify-content: center;
-            gap: 15px;
-            flex-wrap: wrap;
-        }
-
-        .btn-primary {
-            background: #ffd24d;
-            color: var(--primary-dark-maroon);
-            padding: 12px 28px;
-            border-radius: 30px;
-            font-weight: 600;
-            text-decoration: none;
-            transition: 0.3s;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .btn-primary:hover {
-            background: #fff;
-            transform: translateY(-2px);
-        }
-
-        .btn-secondary {
-            background: transparent;
-            color: #fff;
-            border: 2px solid #fff;
-            padding: 12px 28px;
-            border-radius: 30px;
-            font-weight: 600;
-            text-decoration: none;
-            transition: 0.3s;
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .btn-secondary:hover {
-            background: #fff;
-            color: var(--primary-maroon);
-        }
-
-        /* Features Bar */
-        .features-strip {
-            background: #fff;
-            padding: 30px 20px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.04);
-            border-bottom: 1px solid #fae8c8;
-        }
-
-        .features-container {
-            max-width: 1100px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 20px;
-            text-align: center;
-        }
-
-        .feature-item {
-            padding: 15px;
-        }
-
-        .feature-item i {
-            font-size: 1.8rem;
-            color: var(--saffron-orange);
-            margin-bottom: 8px;
-        }
-
-        .feature-item h4 {
-            font-size: 1rem;
-            font-weight: 600;
-            margin-bottom: 4px;
-        }
-
-        .feature-item p {
-            font-size: 0.85rem;
-            color: var(--text-muted);
-        }
-
-        /* Section Layout */
-        .section-container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 70px 20px;
-        }
-
-        .section-header {
-            text-align: center;
-            margin-bottom: 45px;
-        }
-
-        .section-header h2 {
-            font-size: 2.2rem;
-            color: var(--primary-maroon);
-            margin-bottom: 8px;
-            position: relative;
-            display: inline-block;
-        }
-
-        .section-header h2::after {
-            content: "✦ ॐ ✦";
-            display: block;
-            font-size: 0.85rem;
-            color: var(--saffron-orange);
-            margin-top: 5px;
-            letter-spacing: 3px;
-        }
-
-        .section-header p {
-            color: var(--text-muted);
-            font-size: 1rem;
-        }
-
-        /* Services Grid */
-        .services-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-            gap: 25px;
-        }
-
-        .service-card {
-            background: var(--card-bg);
-            border: 1px solid #fae5be;
-            border-radius: 12px;
-            padding: 30px 20px;
-            text-align: center;
-            transition: all 0.3s ease;
-            position: relative;
-            overflow: hidden;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-        }
-
-        .service-card::before {
-            content: "";
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            height: 4px;
-            background: linear-gradient(90deg, var(--saffron-orange), var(--primary-maroon));
-        }
-
-        .service-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 25px rgba(217, 83, 30, 0.12);
-            border-color: var(--saffron-orange);
-        }
-
-        .service-icon {
-            width: 65px;
-            height: 65px;
-            background: #fff6e8;
-            color: var(--primary-maroon);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.6rem;
-            margin: 0 auto 18px;
-            border: 1px dashed var(--saffron-orange);
-        }
-
-        .service-card h3 {
-            font-size: 1.15rem;
-            color: var(--primary-maroon);
-            margin-bottom: 4px;
-        }
-
-        .devanagari-title {
-            color: var(--saffron-orange);
-            font-weight: 600;
-            font-size: 1rem;
-            margin-bottom: 12px;
-        }
-
-        .service-card p {
-            font-size: 0.88rem;
-            color: var(--text-muted);
-            margin-bottom: 20px;
-        }
-
-        .btn-card {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 6px;
-            text-decoration: none;
-            color: var(--primary-maroon);
-            font-weight: 600;
-            font-size: 0.88rem;
-            border: 1px solid var(--primary-maroon);
-            padding: 8px 16px;
-            border-radius: 20px;
-            transition: 0.3s;
-        }
-
-        .service-card:hover .btn-card {
-            background: var(--primary-maroon);
-            color: #fff;
-        }
-
-        /* About Priest Section */
-        .about-section {
-            background: #fff7eb;
-            border-top: 1px solid #fae8c8;
-            border-bottom: 1px solid #fae8c8;
-        }
-
-        .about-grid {
-            display: grid;
-            grid-template-columns: 1fr 1.2fr;
-            gap: 40px;
-            align-items: center;
-        }
-
-        .about-card {
-            background: #fff;
-            padding: 35px;
-            border-radius: 12px;
-            border: 2px solid var(--gold-border);
-            text-align: center;
-            box-shadow: 0 6px 20px rgba(0,0,0,0.04);
-        }
-
-        .priest-avatar {
-            width: 110px;
-            height: 110px;
-            background: #ffe3b3;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 3rem;
-            color: var(--primary-maroon);
-            margin: 0 auto 15px;
-            border: 3px solid var(--primary-maroon);
-        }
-
-        .about-card h3 {
-            font-size: 1.5rem;
-            color: var(--primary-maroon);
-        }
-
-        .about-card .subtitle {
-            color: var(--saffron-orange);
-            font-weight: 600;
-            margin-bottom: 15px;
-        }
-
-        .about-text h3 {
-            font-size: 1.8rem;
-            color: var(--primary-maroon);
-            margin-bottom: 15px;
-        }
-
-        .about-text p {
-            margin-bottom: 15px;
-            color: var(--text-muted);
-        }
-
-        .highlight-box {
-            background: #fff;
-            padding: 15px 20px;
-            border-left: 4px solid var(--saffron-orange);
-            border-radius: 4px;
-            margin-top: 20px;
-        }
-
-        /* Direct Call Section */
-        .call-action-card {
-            background: #fff;
-            max-width: 750px;
-            margin: 0 auto;
-            padding: 45px 30px;
-            border-radius: 16px;
-            box-shadow: 0 8px 30px rgba(0,0,0,0.07);
-            border: 2px solid #fae5be;
-            text-align: center;
-        }
-
-        .call-action-card .phone-display {
-            display: inline-flex;
-            align-items: center;
-            gap: 12px;
-            font-size: 2.2rem;
-            font-weight: 700;
-            color: var(--primary-maroon);
-            text-decoration: none;
-            background: #fff7eb;
-            border: 2px dashed var(--saffron-orange);
-            padding: 14px 30px;
-            border-radius: 50px;
-            margin: 20px 0;
-            transition: all 0.3s ease;
-        }
-
-        .call-action-card .phone-display:hover {
-            background: var(--primary-maroon);
-            color: #fff;
-            border-style: solid;
-            transform: scale(1.03);
-        }
-
-        /* Footer */
-        footer {
-            background: var(--primary-dark-maroon);
-            color: #fff;
-            padding: 40px 20px 20px;
-            text-align: center;
-        }
-
-        .footer-content {
-            max-width: 600px;
-            margin: 0 auto 25px;
-        }
-
-        .footer-phone {
-            font-size: 1.4rem;
-            color: #ffd27d;
-            font-weight: 700;
-            text-decoration: none;
-            display: inline-block;
-            margin: 10px 0;
-        }
-
-        .copyright {
-            font-size: 0.8rem;
-            color: rgba(255,255,255,0.6);
-            border-top: 1px solid rgba(255,255,255,0.1);
-            padding-top: 15px;
-        }
-
-        /* Floating Call Button */
-        .phone-float {
-            position: fixed;
-            bottom: 25px;
-            right: 25px;
-            background: linear-gradient(135deg, var(--primary-maroon), var(--primary-dark-maroon));
-            color: #ffd27d;
-            width: 60px;
-            height: 60px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 24px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
-            z-index: 1000;
-            text-decoration: none;
-            transition: transform 0.3s ease, background 0.3s ease;
-            border: 2px solid #ffd27d;
-        }
-
-        .phone-float:hover {
-            transform: scale(1.1);
-            color: #fff;
-        }
-
-        /* Responsive Breakpoints */
-        @media (max-width: 768px) {
-            .top-bar {
-                flex-direction: column;
-                gap: 5px;
-                text-align: center;
-            }
-            .nav-links {
-                display: none;
-            }
-            .hero h2 {
-                font-size: 1.8rem;
-            }
-            .about-grid {
-                grid-template-columns: 1fr;
-            }
-            .call-action-card .phone-display {
-                font-size: 1.5rem;
-                padding: 10px 20px;
-            }
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ajit Acharya | Authentic Vedic Puja & Ritual Services</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800&family=Poppins:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+  <!-- FontAwesome for Spiritual & UI Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    :root {
+      --primary-maroon: #800020;
+      --primary-dark-maroon: #5b0017;
+      --saffron-orange: #FF8C00;
+      --golden-yellow: #f4a200;
+      --warm-bg: #fffdf9;
+      --card-bg: #ffffff;
+      --text-dark: #2d2621;
+      --text-muted: #665b53;
+      --gold-border: #e2c079;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: var(--warm-bg);
+      color: var(--text-dark);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    h1,
+    h2,
+    h3,
+    .brand-title {
+      font-family: 'Cinzel', serif;
+    }
+
+    /* Top Header Bar */
+    .top-bar {
+      background-color: var(--primary-dark-maroon);
+      color: #fff;
+      padding: 8px 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.88rem;
+    }
+
+    .top-bar a {
+      color: #ffd27d;
+      text-decoration: none;
+      margin-left: 15px;
+      font-weight: 500;
+    }
+
+    /* Main Navigation */
+    header {
+      background: #fff;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo-area {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+
+    .om-symbol {
+      font-size: 2.2rem;
+      color: var(--primary-maroon);
+      line-height: 1;
+    }
+
+    .brand-text h1 {
+      font-size: 1.35rem;
+      color: var(--primary-maroon);
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+
+    .brand-text p {
+      font-size: 0.75rem;
+      color: var(--saffron-orange);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+      gap: 25px;
+      align-items: center;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-dark);
+      font-weight: 500;
+      font-size: 0.95rem;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: var(--primary-maroon);
+    }
+
+    .btn-call {
+      background: linear-gradient(135deg, var(--primary-maroon), var(--primary-dark-maroon));
+      color: #fff !important;
+      padding: 9px 20px;
+      border-radius: 25px;
+      box-shadow: 0 4px 8px rgba(128, 0, 32, 0.25);
+      transition: 0.3s;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn-call:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 12px rgba(128, 0, 32, 0.35);
+    }
+
+    /* Hero Banner */
+    .hero {
+      background: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+        radial-gradient(circle, #f98b10 0%, #b73204 60%, #520010 100%);
+      color: #fff;
+      padding: 80px 20px;
+      text-align: center;
+      position: relative;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 10px;
+      background: repeating-linear-gradient(90deg, #fdb813, #fdb813 15px, #d9531e 15px, #d9531e 30px);
+    }
+
+    .hero-content {
+      max-width: 850px;
+      margin: 0 auto;
+    }
+
+    .hero-om {
+      font-size: 3.5rem;
+      color: #ffd875;
+      margin-bottom: 10px;
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 15px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+    }
+
+    .hero p {
+      font-size: 1.15rem;
+      margin-bottom: 30px;
+      color: #fff2d6;
+    }
+
+    .hero-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background: #ffd24d;
+      color: var(--primary-dark-maroon);
+      padding: 12px 28px;
+      border-radius: 30px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: 0.3s;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn-primary:hover {
+      background: #fff;
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: #fff;
+      border: 2px solid #fff;
+      padding: 12px 28px;
+      border-radius: 30px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: 0.3s;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn-secondary:hover {
+      background: #fff;
+      color: var(--primary-maroon);
+    }
+
+    /* Features Bar */
+    .features-strip {
+      background: #fff;
+      padding: 30px 20px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+      border-bottom: 1px solid #fae8c8;
+    }
+
+    .features-container {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      text-align: center;
+    }
+
+    .feature-item {
+      padding: 15px;
+    }
+
+    .feature-item i {
+      font-size: 1.8rem;
+      color: var(--saffron-orange);
+      margin-bottom: 8px;
+    }
+
+    .feature-item h4 {
+      font-size: 1rem;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .feature-item p {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    /* Section Layout */
+    .section-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 70px 20px;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 45px;
+    }
+
+    .section-header h2 {
+      font-size: 2.2rem;
+      color: var(--primary-maroon);
+      margin-bottom: 8px;
+      position: relative;
+      display: inline-block;
+    }
+
+    .section-header h2::after {
+      content: "✦ ॐ ✦";
+      display: block;
+      font-size: 0.85rem;
+      color: var(--saffron-orange);
+      margin-top: 5px;
+      letter-spacing: 3px;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      font-size: 1rem;
+    }
+
+    /* Services Grid */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+    }
+
+    .service-card {
+      background: var(--card-bg);
+      border: 1px solid #fae5be;
+      border-radius: 12px;
+      padding: 30px 20px;
+      text-align: center;
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .service-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--saffron-orange), var(--primary-maroon));
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(217, 83, 30, 0.12);
+      border-color: var(--saffron-orange);
+    }
+
+    .service-icon {
+      width: 65px;
+      height: 65px;
+      background: #fff6e8;
+      color: var(--primary-maroon);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.6rem;
+      margin: 0 auto 18px;
+      border: 1px dashed var(--saffron-orange);
+    }
+
+    .service-card h3 {
+      font-size: 1.15rem;
+      color: var(--primary-maroon);
+      margin-bottom: 4px;
+    }
+
+    .devanagari-title {
+      color: var(--saffron-orange);
+      font-weight: 600;
+      font-size: 1rem;
+      margin-bottom: 12px;
+    }
+
+    .service-card p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 20px;
+    }
+
+    .btn-card {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      text-decoration: none;
+      color: var(--primary-maroon);
+      font-weight: 600;
+      font-size: 0.88rem;
+      border: 1px solid var(--primary-maroon);
+      padding: 8px 16px;
+      border-radius: 20px;
+      transition: 0.3s;
+    }
+
+    .service-card:hover .btn-card {
+      background: var(--primary-maroon);
+      color: #fff;
+    }
+
+    /* About Priest Section */
+    .about-section {
+      background: #fff7eb;
+      border-top: 1px solid #fae8c8;
+      border-bottom: 1px solid #fae8c8;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .about-card {
+      background: #fff;
+      padding: 35px;
+      border-radius: 12px;
+      border: 2px solid var(--gold-border);
+      text-align: center;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+    }
+
+    .priest-avatar {
+      width: 110px;
+      height: 110px;
+      background: #ffe3b3;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 3rem;
+      color: var(--primary-maroon);
+      margin: 0 auto 15px;
+      border: 3px solid var(--primary-maroon);
+    }
+
+    .about-card h3 {
+      font-size: 1.5rem;
+      color: var(--primary-maroon);
+    }
+
+    .about-card .subtitle {
+      color: var(--saffron-orange);
+      font-weight: 600;
+      margin-bottom: 15px;
+    }
+
+    .about-text h3 {
+      font-size: 1.8rem;
+      color: var(--primary-maroon);
+      margin-bottom: 15px;
+    }
+
+    .about-text p {
+      margin-bottom: 15px;
+      color: var(--text-muted);
+    }
+
+    .highlight-box {
+      background: #fff;
+      padding: 15px 20px;
+      border-left: 4px solid var(--saffron-orange);
+      border-radius: 4px;
+      margin-top: 20px;
+    }
+
+    /* Direct Call Section */
+    .call-action-card {
+      background: #fff;
+      max-width: 750px;
+      margin: 0 auto;
+      padding: 45px 30px;
+      border-radius: 16px;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.07);
+      border: 2px solid #fae5be;
+      text-align: center;
+    }
+
+    .call-action-card .phone-display {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: var(--primary-maroon);
+      text-decoration: none;
+      background: #fff7eb;
+      border: 2px dashed var(--saffron-orange);
+      padding: 14px 30px;
+      border-radius: 50px;
+      margin: 20px 0;
+      transition: all 0.3s ease;
+    }
+
+    .call-action-card .phone-display:hover {
+      background: var(--primary-maroon);
+      color: #fff;
+      border-style: solid;
+      transform: scale(1.03);
+    }
+
+    /* Footer */
+    footer {
+      background: var(--primary-dark-maroon);
+      color: #fff;
+      padding: 40px 20px 20px;
+      text-align: center;
+    }
+
+    .footer-content {
+      max-width: 600px;
+      margin: 0 auto 25px;
+    }
+
+    .footer-phone {
+      font-size: 1.4rem;
+      color: #ffd27d;
+      font-weight: 700;
+      text-decoration: none;
+      display: inline-block;
+      margin: 10px 0;
+    }
+
+    .copyright {
+      font-size: 0.8rem;
+      color: rgba(255, 255, 255, 0.6);
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      padding-top: 15px;
+    }
+
+    /* Floating Call Button */
+    .phone-float {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      background: linear-gradient(135deg, var(--primary-maroon), var(--primary-dark-maroon));
+      color: #ffd27d;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+      z-index: 1000;
+      text-decoration: none;
+      transition: transform 0.3s ease, background 0.3s ease;
+      border: 2px solid #ffd27d;
+    }
+
+    .phone-float:hover {
+      transform: scale(1.1);
+      color: #fff;
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 768px) {
+      .top-bar {
+        flex-direction: column;
+        gap: 5px;
+        text-align: center;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .hero h2 {
+        font-size: 1.8rem;
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .call-action-card .phone-display {
+        font-size: 1.5rem;
+        padding: 10px 20px;
+      }
+    }
+  </style>
 </head>
+
 <body>
 
-    <!-- Top contact bar -->
-    <div class="top-bar">
-        <div><i class="fas fa-om"></i> Vedic Purohit & Astrological Rituals</div>
+  <!-- Top contact bar -->
+  <div class="top-bar">
+    <div><i class="fas fa-om"></i> Vedic Purohit & Astrological Rituals</div>
+    <div>
+      <span><i class="fas fa-phone-alt"></i> Direct Call: <a href="tel:0413086962">0413 086 962</a></span>
+    </div>
+  </div>
+
+  <!-- Main Navigation Bar -->
+  <header>
+    <nav>
+      <a href="#" class="logo-area">
+        <span class="om-symbol">ॐ</span>
+        <div class="brand-text">
+          <h1>Ajit Acharya</h1>
+          <p>Puja & Ritual Services</p>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About Pandit Ji</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="tel:0413086962" class="btn-call"><i class="fas fa-phone-alt"></i> Call: 0413 086 962</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-om">ॐ</div>
+      <h2>Puja Services For Every Auspicious Occasion</h2>
+      <p>Performed with devotion, proper Vedic vidhi, traditional chanting, and pure samagri by <strong>Ajit
+          Acharya</strong>.</p>
+      <div class="hero-buttons">
+        <a href="tel:0413086962" class="btn-primary"><i class="fas fa-phone-alt"></i> Call Now: 0413 086 962</a>
+        <a href="#services" class="btn-secondary"><i class="fas fa-list-ul"></i> View All Pujas</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Services Section -->
+  <section class="section-container" id="services">
+    <div class="section-header">
+      <h2>Main Puja Services</h2>
+      <p>Sacred ceremonies conducted in full accordance with Vedic scriptures</p>
+    </div>
+
+    <div class="services-grid">
+      <!-- 1. Baby Naming (न्वारन) -->
+      <div class="service-card">
         <div>
-            <span><i class="fas fa-phone-alt"></i> Direct Call: <a href="tel:0413086962">0413 086 962</a></span>
+          <div class="service-icon"><i class="fas fa-baby"></i></div>
+          <h3>Baby Naming</h3>
+          <div class="devanagari-title">(न्वारन / Nwaran)</div>
+          <p>Auspicious naming ceremony invoking planetary blessings and good health for the newborn.</p>
         </div>
+        <a href="tel:0413086962" class="btn-card"><i class="fas fa-phone-alt"></i> Call to Book</a>
+      </div>
+
+      <!-- 2. Weaning Ceremony (अन्नप्राशन) -->
+      <div class="service-card">
+        <div>
+          <div class="service-icon"><i class="fas fa-utensils"></i></div>
+          <h3>Weaning Ceremony</h3>
+          <div class="devanagari-title">(अन्नप्राशन / Annaprashan)</div>
+          <p>The sacred first solid feeding ceremony praying for purity, longevity, and prosperity.</p>
+        </div>
+        <a href="tel:0413086962" class="btn-card"><i class="fas fa-phone-alt"></i> Call to Book</a>
+      </div>
+
+      <!-- 3. Ghar Puja (घर पूजा) -->
+      <div class="service-card">
+        <div>
+          <div class="service-icon"><i class="fas fa-place-of-worship"></i></div>
+          <h3>Ghar Puja</h3>
+          <div class="devanagari-title">(घर पूजा)</div>
+          <p>Regular household pujas to cleanse living spaces, remove obstacles, and invite peace.</p>
+        </div>
+        <a href="tel:0413086962" class="btn-card"><i class="fas fa-phone-alt"></i> Call to Book</a>
+      </div>
+
+      <!-- 4. Griha Prabesh (गृहप्रवेश) -->
+      <div class="service-card">
+        <div>
+          <div class="service-icon"><i class="fas fa-home"></i></div>
+          <h3>Griha Prabesh</h3>
+          <div class="devanagari-title">(गृहप्रवेश / House Warming)</div>
+          <p>Vastu Shanti, Navagraha and Havan rituals before moving into a new home or unit.</p>
+        </div>
+        <a href="tel:0413086962" class="btn-card"><i class="fas fa-phone-alt"></i> Call to Book</a>
+      </div>
+
+      <!-- 5. Rudri Puja (रुद्री पूजा) -->
+      <div class="service-card">
+        <div>
+          <div class="service-icon"><i class="fas fa-water"></i></div>
+          <h3>Rudri Puja</h3>
+          <div class="devanagari-title">(रुद्री पूजा / Rudrabhishek)</div>
+          <p>Powerful Lord Shiva Abhishekam and chanting for removing karmic hurdles and illness.</p>
+        </div>
+        <a href="tel:0413086962" class="btn-card"><i class="fas fa-phone-alt"></i> Call to Book</a>
+      </div>
+
+      <!-- 6. Satyanarayan Puja (सत्यनारायण पूजा) -->
+      <div class="service-card">
+        <div>
+          <div class="service-icon"><i class="fas fa-sun"></i></div>
+          <h3>Satyanarayan Puja</h3>
+          <div class="devanagari-title">(सत्यनारायण पूजा)</div>
+          <p>Katha and prayers to Lord Vishnu for family harmony, business prosperity, and well-being.</p>
+        </div>
+        <a href="tel:0413086962" class="btn-card"><i class="fas fa-phone-alt"></i> Call to Book</a>
+      </div>
+
+      <!-- 7. Graha Shanti Puja (ग्रह शान्ति पूजा) -->
+      <div class="service-card">
+        <div>
+          <div class="service-icon"><i class="fas fa-star-and-crescent"></i></div>
+          <h3>Graha Shanti Puja</h3>
+          <div class="devanagari-title">(ग्रह शान्ति पूजा)</div>
+          <p>Navagraha ritual to pacify malefic planetary influences and balance cosmic energies.</p>
+        </div>
+        <a href="tel:0413086962" class="btn-card"><i class="fas fa-phone-alt"></i> Call to Book</a>
+      </div>
+
+      <!-- 8. Birthday Puja (जन्मदिन पूजा) -->
+      <div class="service-card">
+        <div>
+          <div class="service-icon"><i class="fas fa-birthday-cake"></i></div>
+          <h3>Birthday Puja</h3>
+          <div class="devanagari-title">(जन्मदिन पूजा )</div>
+          <p>जन्मदिन पूजा especially performed for health, victory, inner strength, guidance on the path of
+            righteousness, life and spiritual growth.</p>
+        </div>
+        <a href="tel:0413086962" class="btn-card"><i class="fas fa-phone-alt"></i> Call to Book</a>
+      </div>
+
+      <!-- 9. All types of puja -->
+      <div class="service-card">
+        <div>
+          <div class="service-icon"><i class="fas fa-dharmachakra"></i></div>
+          <h3>All Types of Puja</h3>
+          <div class="devanagari-title">(अन्य सबै प्रकारका पूजा)</div>
+          <p>Customized Sanskar rituals, Havans, festive pujas, and special Vedic ceremonies on request.</p>
+        </div>
+        <a href="tel:0413086962" class="btn-card"><i class="fas fa-phone-alt"></i> Call to Book</a>
+      </div>
+    </div>
+  </section>
+  <!-- Key Features Strip -->
+  <div class="features-strip">
+    <div class="features-container">
+      <div class="feature-item">
+        <i class="fas fa-book-open"></i>
+        <h4>Vedic Vidhi</h4>
+        <p>Authentic mantras & rituals</p>
+      </div>
+      <div class="feature-item">
+        <i class="fas fa-home"></i>
+        <h4>Home & Temple</h4>
+        <p>Available at your doorstep</p>
+      </div>
+      <div class="feature-item">
+        <i class="fas fa-hands-helping"></i>
+        <h4>Complete Guidance</h4>
+        <p>Samagri list & muhurat advice</p>
+      </div>
+      <div class="feature-item">
+        <i class="fas fa-heart"></i>
+        <h4>Personalized Care</h4>
+        <p>Tailored to family traditions</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- About Priest Section -->
+  <section class="about-section" id="about">
+    <div class="section-container">
+      <div class="about-grid">
+        <div class="about-card">
+          <div class="priest-avatar">
+            <i class="fas fa-user-tie"></i>
+          </div>
+          <h3>Ajit Acharya</h3>
+          <div class="subtitle">Vedic Pandit & Priest</div>
+          <p style="font-size: 0.9rem; color: var(--text-muted);">Serving the community with dedicated ritual guidance,
+            clear Sanskrit recitation, and proper vidhi.</p>
+          <a href="tel:0413086962" class="btn-primary" style="display:inline-flex; margin-top: 15px;">
+            <i class="fas fa-phone-alt"></i> Call: 0413 086 962
+          </a>
+        </div>
+
+        <div class="about-text">
+          <h3>Dedicated to Authentic Vedic Rituals</h3>
+          <p>Whether you are welcoming a newborn, moving into a new residence, or performing an annual family sankalp,
+            <strong>Pandit Ajit Acharya</strong> provides complete ritual services tailored to your customs.</p>
+          <p>Every ceremony is conducted with clarity, explaining the significance of each step so you and your family
+            can experience the true divine essence of the prayers.</p>
+
+          <div class="highlight-box">
+            <strong><i class="fas fa-check-circle" style="color: var(--saffron-orange);"></i> Direct
+              Consultation:</strong> Speak directly with Pandit Ji to discuss auspicious Muhurat timings, required
+            samagri, and preparation details.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Direct Call Booking Section -->
+  <section class="section-container" id="contact">
+    <div class="section-header">
+      <h2>Book a Puja</h2>
+      <p>Directly contact Pandit Ji to fix dates and discuss ritual arrangements</p>
     </div>
 
-    <!-- Main Navigation Bar -->
-    <header>
-        <nav>
-            <a href="#" class="logo-area">
-                <span class="om-symbol">ॐ</span>
-                <div class="brand-text">
-                    <h1>Ajit Acharya</h1>
-                    <p>Puja & Ritual Services</p>
-                </div>
-            </a>
-            <ul class="nav-links">
-                <li><a href="#services">Services</a></li>
-                <li><a href="#about">About Pandit Ji</a></li>
-                <li><a href="#contact">Contact</a></li>
-                <li><a href="tel:0413086962" class="btn-call"><i class="fas fa-phone-alt"></i> Call: 0413 086 962</a></li>
-            </ul>
-        </nav>
-    </header>
+    <div class="call-action-card">
+      <i class="fas fa-phone-volume" style="font-size: 3rem; color: var(--saffron-orange); margin-bottom: 15px;"></i>
+      <h3 style="font-size: 1.6rem; color: var(--primary-maroon); margin-bottom: 8px;">Call Ajit Acharya</h3>
+      <p style="color: var(--text-muted); max-width: 500px; margin: 0 auto 15px;">Tap the number below to place a direct
+        phone call for all puja bookings, muhurat calculations, and queries.</p>
 
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="hero-content">
-            <div class="hero-om">ॐ</div>
-            <h2>Puja Services For Every Auspicious Occasion</h2>
-            <p>Performed with devotion, proper Vedic vidhi, traditional chanting, and pure samagri by <strong>Ajit Acharya</strong>.</p>
-            <div class="hero-buttons">
-                <a href="tel:0413086962" class="btn-primary"><i class="fas fa-phone-alt"></i> Call Now: 0413 086 962</a>
-                <a href="#services" class="btn-secondary"><i class="fas fa-list-ul"></i> View All Pujas</a>
-            </div>
-        </div>
-    </section>
+      <a href="tel:0413086962" class="phone-display">
+        <i class="fas fa-phone-alt"></i> 0413 086 962
+      </a>
 
-    <!-- Key Features Strip -->
-    <div class="features-strip">
-        <div class="features-container">
-            <div class="feature-item">
-                <i class="fas fa-book-open"></i>
-                <h4>Vedic Vidhi</h4>
-                <p>Authentic mantras & rituals</p>
-            </div>
-            <div class="feature-item">
-                <i class="fas fa-home"></i>
-                <h4>Home & Temple</h4>
-                <p>Available at your doorstep</p>
-            </div>
-            <div class="feature-item">
-                <i class="fas fa-hands-helping"></i>
-                <h4>Complete Guidance</h4>
-                <p>Samagri list & muhurat advice</p>
-            </div>
-            <div class="feature-item">
-                <i class="fas fa-heart"></i>
-                <h4>Personalized Care</h4>
-                <p>Tailored to family traditions</p>
-            </div>
-        </div>
+      <div style="margin-top: 15px; font-size: 0.9rem; color: var(--text-muted);">
+        <i class="fas fa-clock" style="color: var(--saffron-orange);"></i> Available 7 days a week for consultations
+      </div>
     </div>
+  </section>
 
-    <!-- Main Services Section -->
-    <section class="section-container" id="services">
-        <div class="section-header">
-            <h2>Main Puja Services</h2>
-            <p>Sacred ceremonies conducted in full accordance with Vedic scriptures</p>
-        </div>
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div style="font-size: 2rem; color: #ffd27d; margin-bottom: 5px;">ॐ</div>
+      <h3 style="color:#fff;">Ajit Acharya</h3>
+      <p>Priest & Vedic Ritual Services</p>
+      <a href="tel:0413086962" class="footer-phone"><i class="fas fa-phone-alt"></i> 0413 086 962</a>
+      <p style="font-size: 0.9rem; color: #f6d29b;">Call anytime to schedule your puja & consult muhurats.</p>
+    </div>
+    <div class="copyright">
+      &copy; 2026 Ajit Acharya Puja Services. All rights reserved.
+    </div>
+  </footer>
 
-        <div class="services-grid">
-            <!-- 1. Baby Naming (न्वारन) -->
-            <div class="service-card">
-                <div>
-                    <div class="service-icon"><i class="fas fa-baby"></i></div>
-                    <h3>Baby Naming</h3>
-                    <div class="devanagari-title">(न्वारन / Nwaran)</div>
-                    <p>Auspicious naming ceremony invoking planetary blessings and good health for the newborn.</p>
-                </div>
-                <a href="tel:0413086962" class="btn-card"><i class="fas fa-phone-alt"></i> Call to Book</a>
-            </div>
-
-            <!-- 2. Weaning Ceremony (अन्नप्राशन) -->
-            <div class="service-card">
-                <div>
-                    <div class="service-icon"><i class="fas fa-utensils"></i></div>
-                    <h3>Weaning Ceremony</h3>
-                    <div class="devanagari-title">(अन्नप्राशन / Annaprashan)</div>
-                    <p>The sacred first solid feeding ceremony praying for purity, longevity, and prosperity.</p>
-                </div>
-                <a href="tel:0413086962" class="btn-card"><i class="fas fa-phone-alt"></i> Call to Book</a>
-            </div>
-
-            <!-- 3. Ghar Puja (घर पूजा) -->
-            <div class="service-card">
-                <div>
-                    <div class="service-icon"><i class="fas fa-place-of-worship"></i></div>
-                    <h3>Ghar Puja</h3>
-                    <div class="devanagari-title">(घर पूजा)</div>
-                    <p>Regular household pujas to cleanse living spaces, remove obstacles, and invite peace.</p>
-                </div>
-                <a href="tel:0413086962" class="btn-card"><i class="fas fa-phone-alt"></i> Call to Book</a>
-            </div>
-
-            <!-- 4. Griha Prabesh (गृहप्रवेश) -->
-            <div class="service-card">
-                <div>
-                    <div class="service-icon"><i class="fas fa-home"></i></div>
-                    <h3>Griha Prabesh</h3>
-                    <div class="devanagari-title">(गृहप्रवेश / House Warming)</div>
-                    <p>Vastu Shanti, Navagraha and Havan rituals before moving into a new home or unit.</p>
-                </div>
-                <a href="tel:0413086962" class="btn-card"><i class="fas fa-phone-alt"></i> Call to Book</a>
-            </div>
-
-            <!-- 5. Rudri Puja (रुद्री पूजा) -->
-            <div class="service-card">
-                <div>
-                    <div class="service-icon"><i class="fas fa-water"></i></div>
-                    <h3>Rudri Puja</h3>
-                    <div class="devanagari-title">(रुद्री पूजा / Rudrabhishek)</div>
-                    <p>Powerful Lord Shiva Abhishekam and chanting for removing karmic hurdles and illness.</p>
-                </div>
-                <a href="tel:0413086962" class="btn-card"><i class="fas fa-phone-alt"></i> Call to Book</a>
-            </div>
-
-            <!-- 6. Satyanarayan Puja (सत्यनारायण पूजा) -->
-            <div class="service-card">
-                <div>
-                    <div class="service-icon"><i class="fas fa-sun"></i></div>
-                    <h3>Satyanarayan Puja</h3>
-                    <div class="devanagari-title">(सत्यनारायण पूजा)</div>
-                    <p>Katha and prayers to Lord Vishnu for family harmony, business prosperity, and well-being.</p>
-                </div>
-                <a href="tel:0413086962" class="btn-card"><i class="fas fa-phone-alt"></i> Call to Book</a>
-            </div>
-
-            <!-- 7. Graha Shanti Puja (ग्रह शान्ति पूजा) -->
-            <div class="service-card">
-                <div>
-                    <div class="service-icon"><i class="fas fa-star-and-crescent"></i></div>
-                    <h3>Graha Shanti Puja</h3>
-                    <div class="devanagari-title">(ग्रह शान्ति पूजा)</div>
-                    <p>Navagraha ritual to pacify malefic planetary influences and balance cosmic energies.</p>
-                </div>
-                <a href="tel:0413086962" class="btn-card"><i class="fas fa-phone-alt"></i> Call to Book</a>
-            </div>
-
-            <!-- 8. Birthday Puja (जन्मदिन पूजा) -->
-            <div class="service-card">
-                <div>
-                    <div class="service-icon"><i class="fas fa-birthday-cake"></i></div>
-                    <h3>Birthday Puja</h3>
-                    <div class="devanagari-title">(जन्मदिन पूजा )</div>
-                    <p>जन्मदिन पूजा especially performed for health, victory, inner strength, guidance on the path of righteousness, life and spiritual growth.</p>
-                </div>
-                <a href="tel:0413086962" class="btn-card"><i class="fas fa-phone-alt"></i> Call to Book</a>
-            </div>
-
-            <!-- 9. All types of puja -->
-            <div class="service-card">
-                <div>
-                    <div class="service-icon"><i class="fas fa-dharmachakra"></i></div>
-                    <h3>All Types of Puja</h3>
-                    <div class="devanagari-title">(अन्य सबै प्रकारका पूजा)</div>
-                    <p>Customized Sanskar rituals, Havans, festive pujas, and special Vedic ceremonies on request.</p>
-                </div>
-                <a href="tel:0413086962" class="btn-card"><i class="fas fa-phone-alt"></i> Call to Book</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- About Priest Section -->
-    <section class="about-section" id="about">
-        <div class="section-container">
-            <div class="about-grid">
-                <div class="about-card">
-                    <div class="priest-avatar">
-                        <i class="fas fa-user-tie"></i>
-                    </div>
-                    <h3>Ajit Acharya</h3>
-                    <div class="subtitle">Vedic Pandit & Priest</div>
-                    <p style="font-size: 0.9rem; color: var(--text-muted);">Serving the community with dedicated ritual guidance, clear Sanskrit recitation, and proper vidhi.</p>
-                    <a href="tel:0413086962" class="btn-primary" style="display:inline-flex; margin-top: 15px;">
-                        <i class="fas fa-phone-alt"></i> Call: 0413 086 962
-                    </a>
-                </div>
-
-                <div class="about-text">
-                    <h3>Dedicated to Authentic Vedic Rituals</h3>
-                    <p>Whether you are welcoming a newborn, moving into a new residence, or performing an annual family sankalp, <strong>Pandit Ajit Acharya</strong> provides complete ritual services tailored to your customs.</p>
-                    <p>Every ceremony is conducted with clarity, explaining the significance of each step so you and your family can experience the true divine essence of the prayers.</p>
-                    
-                    <div class="highlight-box">
-                        <strong><i class="fas fa-check-circle" style="color: var(--saffron-orange);"></i> Direct Consultation:</strong> Speak directly with Pandit Ji to discuss auspicious Muhurat timings, required samagri, and preparation details.
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Direct Call Booking Section -->
-    <section class="section-container" id="contact">
-        <div class="section-header">
-            <h2>Book a Puja</h2>
-            <p>Directly contact Pandit Ji to fix dates and discuss ritual arrangements</p>
-        </div>
-
-        <div class="call-action-card">
-            <i class="fas fa-phone-volume" style="font-size: 3rem; color: var(--saffron-orange); margin-bottom: 15px;"></i>
-            <h3 style="font-size: 1.6rem; color: var(--primary-maroon); margin-bottom: 8px;">Call Ajit Acharya</h3>
-            <p style="color: var(--text-muted); max-width: 500px; margin: 0 auto 15px;">Tap the number below to place a direct phone call for all puja bookings, muhurat calculations, and queries.</p>
-            
-            <a href="tel:0413086962" class="phone-display">
-                <i class="fas fa-phone-alt"></i> 0413 086 962
-            </a>
-
-            <div style="margin-top: 15px; font-size: 0.9rem; color: var(--text-muted);">
-                <i class="fas fa-clock" style="color: var(--saffron-orange);"></i> Available 7 days a week for consultations
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer>
-        <div class="footer-content">
-            <div style="font-size: 2rem; color: #ffd27d; margin-bottom: 5px;">ॐ</div>
-            <h3 style="color:#fff;">Ajit Acharya</h3>
-            <p>Priest & Vedic Ritual Services</p>
-            <a href="tel:0413086962" class="footer-phone"><i class="fas fa-phone-alt"></i> 0413 086 962</a>
-            <p style="font-size: 0.9rem; color: #f6d29b;">Call anytime to schedule your puja & consult muhurats.</p>
-        </div>
-        <div class="copyright">
-            &copy; 2026 Ajit Acharya Puja Services. All rights reserved.
-        </div>
-    </footer>
-
-    <!-- Floating Direct Call Button -->
-    <a href="tel:0413086962" class="phone-float" title="Call Pandit Ji Directly">
-        <i class="fas fa-phone-alt"></i>
-    </a>
+  <!-- Floating Direct Call Button -->
+  <a href="tel:0413086962" class="phone-float" title="Call Pandit Ji Directly">
+    <i class="fas fa-phone-alt"></i>
+  </a>
 
 </body>
+
 </html>
